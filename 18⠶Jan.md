@@ -1,5 +1,6 @@
 ## 18
 
+- http://graphics.stanford.edu/courses/cs205a/
 - https://github.com/alexandrumeterez/numericalanalysis
 
 ## 19
