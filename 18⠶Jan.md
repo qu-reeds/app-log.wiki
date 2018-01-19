@@ -7,4 +7,4 @@
 - https://github.com/unixpickle/num-analysis/blob/master/kahan/kahan.go
 - https://github.com/kevinzakka/linalg/blob/master/kahan/sum.py
 - https://www.youtube.com/watch?v=VNJ4lV9VBn4
-- https://github.com/JuliaMath/KahanSummation.jl/
+- https://github.com/JuliaMath/KahanSummation.jl/blob/master/src/KahanSummation.jl
