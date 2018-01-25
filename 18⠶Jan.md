@@ -9,3 +9,9 @@
 - https://github.com/kevinzakka/linalg/blob/master/kahan/sum.py
 - https://www.youtube.com/watch?v=VNJ4lV9VBn4
 - https://github.com/JuliaMath/KahanSummation.jl/blob/master/src/KahanSummation.jl
+
+## 20
+
+- https://plus.google.com/101584889282878921052/posts/d3vV7RRKGzk
+- https://en.wikipedia.org/wiki/Dodgson_condensation
+- https://arxiv.org/abs/math/0408114
