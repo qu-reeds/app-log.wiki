@@ -12,6 +12,8 @@
 
 ## 20
 
+- https://duckduckgo.com/?q=harvard+calculus
+- http://sites.fas.harvard.edu/~math21a/
 - https://plus.google.com/101584889282878921052/posts/d3vV7RRKGzk
 - https://en.wikipedia.org/wiki/Dodgson_condensation
 - https://arxiv.org/abs/math/0408114
