@@ -17,3 +17,7 @@
 - https://plus.google.com/101584889282878921052/posts/d3vV7RRKGzk
 - https://en.wikipedia.org/wiki/Dodgson_condensation
 - https://arxiv.org/abs/math/0408114
+
+## 25
+
+- http://www.stat.umn.edu/geyer/8501/measure.pdf
