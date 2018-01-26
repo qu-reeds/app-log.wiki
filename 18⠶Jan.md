@@ -18,6 +18,10 @@
 - https://en.wikipedia.org/wiki/Dodgson_condensation
 - https://arxiv.org/abs/math/0408114
 
+## 23
+
+- https://arxiv.org/abs/1801.07270
+
 ## 25
 
 - http://www.stat.umn.edu/geyer/8501/measure.pdf
