@@ -25,3 +25,8 @@
 ## 25
 
 - http://www.stat.umn.edu/geyer/8501/measure.pdf
+
+## 27
+
+- https://www.maths.cam.ac.uk/undergrad/course/coursesIA.pdf
+- http://www.maths.cam.ac.uk/undergrad/course/schedules.pdf
