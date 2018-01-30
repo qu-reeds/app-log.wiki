@@ -25,6 +25,8 @@
 ## 23
 
 - [ ] https://arxiv.org/abs/1801.07270
+- [ ] https://plus.google.com/u/0/113086553300459368002/posts/4JUNVA4kHxv
+- [ ] https://artofproblemsolving.com/articles/discrete-math
 
 ## 25
 
@@ -33,6 +35,7 @@
 ## 26
 
 - [ ] http://www.gregegan.net/SCIENCE/Ellipse/Ellipse.html
+- [ ] https://plus.google.com/u/0/113086553300459368002/posts/S8dqEAXQ1is
 
 ## 27
 
