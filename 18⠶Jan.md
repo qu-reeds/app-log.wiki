@@ -14,9 +14,13 @@
 
 - [ ] https://duckduckgo.com/?q=harvard+calculus
 - [ ] http://sites.fas.harvard.edu/~math21a/
-- [ ] https://plus.google.com/101584889282878921052/posts/d3vV7RRKGzk
+- [x] https://plus.google.com/101584889282878921052/posts/d3vV7RRKGzk
 - [ ] https://en.wikipedia.org/wiki/Dodgson_condensation
 - [ ] https://arxiv.org/abs/math/0408114
+
+## 21
+
+- [ ] https://terrytao.wordpress.com/2018/01/19/the-de-bruijn-newman-constant-is-non-negativ/
 
 ## 23
 
