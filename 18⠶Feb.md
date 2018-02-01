@@ -4,3 +4,4 @@
 - [ ] http://nbviewer.jupyter.org/github/fastai/numerical-linear-algebra/tree/master/nbs/
 - [ ] http://parrt.cs.usfca.edu/doc/matrix-calculus/index.html
 - [ ] https://sinews.siam.org/Details-Page/snap-to-structure
+- [ ] https://bankunderground.co.uk/2018/02/01/completing-correlation-matrices/
