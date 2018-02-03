@@ -8,6 +8,7 @@
 
 ## 3
 
+- [ ] http://www.m-a.org.uk/resources/2017-Sep-Proof-Glaisters-MiS.pdf
 - [ ] http://srmart.in/maximum-likelihood-lecture-undergraduates/
 - [ ] http://www.statslab.cam.ac.uk/~rrw1/research/unsolved.html
 - [ ] https://glossary.informs.org/myths/CurrentVersion/myths.pdf
