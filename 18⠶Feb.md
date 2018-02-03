@@ -5,3 +5,7 @@
 - [ ] http://parrt.cs.usfca.edu/doc/matrix-calculus/index.html
 - [ ] https://sinews.siam.org/Details-Page/snap-to-structure
 - [ ] https://bankunderground.co.uk/2018/02/01/completing-correlation-matrices/
+
+## 3
+
+- [ ] http://srmart.in/maximum-likelihood-lecture-undergraduates/
