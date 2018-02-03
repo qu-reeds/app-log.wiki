@@ -9,3 +9,4 @@
 ## 3
 
 - [ ] http://srmart.in/maximum-likelihood-lecture-undergraduates/
+- [ ] https://glossary.informs.org/myths/CurrentVersion/myths.pdf
