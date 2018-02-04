@@ -17,3 +17,5 @@
 - [ ] https://en.wikipedia.org/wiki/Combinatorial_group_theory
 - [ ] http://www-history.mcs.st-andrews.ac.uk/HistTopics/Word_problems.html#s31
 - [ ] http://www-history.mcs.st-andrews.ac.uk/Mathematicians/Artin.html
+- [ ] http://www-history.mcs.st-andrews.ac.uk/Biographies/Poincare.html
+- [ ] https://archive.org/details/linventionmath00poin
