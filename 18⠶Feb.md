@@ -19,3 +19,8 @@
 - [ ] http://www-history.mcs.st-andrews.ac.uk/Mathematicians/Artin.html
 - [ ] http://www-history.mcs.st-andrews.ac.uk/Biographies/Poincare.html
 - [ ] https://archive.org/details/linventionmath00poin
+
+## 4
+
+- [ ] http://www.cs.cmu.edu/~christos/courses/826-resources/PAPERS+BOOK/Kolda-Bader-SAND2007-6702.pdf
+- [ ] http://www-users.math.umn.edu/~shenx179/presentation.pdf
