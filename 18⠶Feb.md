@@ -24,3 +24,4 @@
 
 - [ ] http://www.cs.cmu.edu/~christos/courses/826-resources/PAPERS+BOOK/Kolda-Bader-SAND2007-6702.pdf
 - [ ] http://www-users.math.umn.edu/~shenx179/presentation.pdf
+- [ ] http://www.matrixcalculus.org/
