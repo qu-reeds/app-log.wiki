@@ -14,5 +14,6 @@
 - [ ] https://glossary.informs.org/myths/CurrentVersion/myths.pdf
 - [x] http://www-history.mcs.st-andrews.ac.uk/Biographies/Nielsen_Jakob.html
 - [ ] http://www-history.mcs.st-andrews.ac.uk/Biographies/Dehn.html
-- [ ] https://en.m.wikipedia.org/wiki/Combinatorial_group_theory
+- [ ] https://en.wikipedia.org/wiki/Combinatorial_group_theory
 - [ ] http://www-history.mcs.st-andrews.ac.uk/HistTopics/Word_problems.html#s31
+- [ ] http://www-history.mcs.st-andrews.ac.uk/Mathematicians/Artin.html
