@@ -12,3 +12,6 @@
 - [ ] http://srmart.in/maximum-likelihood-lecture-undergraduates/
 - [ ] http://www.statslab.cam.ac.uk/~rrw1/research/unsolved.html
 - [ ] https://glossary.informs.org/myths/CurrentVersion/myths.pdf
+- [ ] http://www-history.mcs.st-andrews.ac.uk/Biographies/Nielsen_Jakob.html
+- [ ] http://www-history.mcs.st-andrews.ac.uk/Biographies/Dehn.html
+- [ ] https://en.m.wikipedia.org/wiki/Combinatorial_group_theory
