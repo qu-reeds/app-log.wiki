@@ -29,3 +29,7 @@
 ## 5
 
 - [ ] http://robjlow.blogspot.co.uk/2018/02/whats-number-2-really.html
+
+## 7
+
+- [ ] https://beta.observablehq.com/@tophtucker/theres-plenty-of-room-in-the-corners
