@@ -33,3 +33,9 @@
 ## 7
 
 - [ ] https://beta.observablehq.com/@tophtucker/theres-plenty-of-room-in-the-corners
+
+## 10
+
+- [ ] http://marc-b-reynolds.github.io/quaternions/2016/05/17/QuatAsComplex.html
+- [ ] http://www.reedbeta.com/blog/nested-complex-numbers/
+- [ ] http://www.reedbeta.com/blog/why-quaternions-double-cover/
