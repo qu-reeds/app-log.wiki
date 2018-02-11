@@ -39,3 +39,7 @@
 - [ ] http://marc-b-reynolds.github.io/quaternions/2016/05/17/QuatAsComplex.html
 - [ ] http://www.reedbeta.com/blog/nested-complex-numbers/
 - [ ] http://www.reedbeta.com/blog/why-quaternions-double-cover/
+
+## 11
+
+- [ ] Eggen et al. (2005) [A Transition to Advanced Mathematics](http://fac.ksu.edu.sa/sites/default/files/131_book_transition_to_advanced_mathematics.pdf)
