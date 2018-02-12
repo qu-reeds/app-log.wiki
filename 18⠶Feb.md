@@ -44,3 +44,7 @@
 
 - [ ] Eggen et al. (2005) [A Transition to Advanced Mathematics](http://fac.ksu.edu.sa/sites/default/files/131_book_transition_to_advanced_mathematics.pdf)
 - [ ] http://alpha.math.uga.edu/~pete/expositions2012.html
+
+## 12
+
+- [ ] https://vknight.org/unpeudemath/math/2018/02/07/differentiating-quadratic-forms.html
