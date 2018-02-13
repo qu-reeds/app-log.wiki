@@ -44,6 +44,7 @@
 
 - [ ] Eggen et al. (2005) [A Transition to Advanced Mathematics](http://fac.ksu.edu.sa/sites/default/files/131_book_transition_to_advanced_mathematics.pdf)
 - [ ] http://alpha.math.uga.edu/~pete/expositions2012.html
+- [ ] http://math.uga.edu/~pete/settheorypart1.pdf
 
 ## 12
 
