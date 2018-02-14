@@ -49,3 +49,8 @@
 ## 12
 
 - [ ] https://vknight.org/unpeudemath/math/2018/02/07/differentiating-quadratic-forms.html
+
+## 14
+
+- [ ] http://www.science4all.org/article/flat-torus/
+- [ ] http://www.science4all.org/scottmckinney/non-euclidean-geometry-and-map-making/
