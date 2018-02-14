@@ -52,5 +52,5 @@
 
 ## 14
 
-- [ ] http://www.science4all.org/article/flat-torus/
+- [x] http://www.science4all.org/article/flat-torus/
 - [ ] http://www.science4all.org/scottmckinney/non-euclidean-geometry-and-map-making/
