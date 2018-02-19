@@ -54,3 +54,8 @@
 
 - [x] http://www.science4all.org/article/flat-torus/
 - [ ] http://www.science4all.org/scottmckinney/non-euclidean-geometry-and-map-making/
+
+## 19
+
+- [ ] http://mathoverflow.net/questions/25983/intuitive-crutches-for-higher-dimensional-thinking
+- [ ] http://mathoverflow.net/posts/26010/revisions
