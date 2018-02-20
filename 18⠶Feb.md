@@ -63,3 +63,5 @@
 ## 20
 
 - [ ] http://www.combinatorics.org/ojs/index.php/eljc/article/view/v24i3p57
+- https://arxiv.org/abs/1802.06742
+  - [`tw`](https://twitter.com/JukkaSuomela/status/965928052432744449)
