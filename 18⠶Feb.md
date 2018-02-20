@@ -64,4 +64,5 @@
 
 - [ ] http://www.combinatorics.org/ojs/index.php/eljc/article/view/v24i3p57
 - https://arxiv.org/abs/1802.06742
+  - [`src`](https://github.com/suomela/recoloring)
   - [`tw`](https://twitter.com/JukkaSuomela/status/965928052432744449)
