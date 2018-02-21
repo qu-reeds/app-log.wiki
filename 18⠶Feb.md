@@ -59,3 +59,7 @@
 
 - [ ] http://mathoverflow.net/questions/25983/intuitive-crutches-for-higher-dimensional-thinking
 - [ ] http://mathoverflow.net/posts/26010/revisions
+
+## 20
+
+- [ ] https://csustan.csustan.edu/~tom/Clustering/GraphLaplacian-tutorial.pdf
