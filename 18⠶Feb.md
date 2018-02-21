@@ -67,6 +67,6 @@
   - [`src`](https://github.com/suomela/recoloring)
   - [`tw`](https://twitter.com/JukkaSuomela/status/965928052432744449)
 - https://cameroncounts.wordpress.com/2011/12/22/a-research-visit-2/
-- http://www.combinatorics.org/ojs/index.php/eljc/article/view/v24i1p21)
+- http://www.combinatorics.org/ojs/index.php/eljc/article/view/v24i1p21
 - https://cameroncounts.wordpress.com/2012/04/12/counting-colourings-of-graphs/
 - https://cameroncounts.wordpress.com/2015/02/11/orbital-combinatorics/
