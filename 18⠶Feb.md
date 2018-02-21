@@ -63,3 +63,18 @@
 ## 20
 
 - [ ] https://csustan.csustan.edu/~tom/Clustering/GraphLaplacian-tutorial.pdf
+- [ ] http://www.combinatorics.org/ojs/index.php/eljc/article/view/v24i3p57
+- [ ] bonamy18 ⠶ [Distributed Recoloring](http://arxiv.org/abs/1802.06742v1)
+  - [`src`](https://github.com/suomela/recoloring)
+  - [`tw`](https://twitter.com/JukkaSuomela/status/965928052432744449)
+- [ ] https://cameroncounts.wordpress.com/2011/12/22/a-research-visit-2/
+- [ ] http://www.combinatorics.org/ojs/index.php/eljc/article/view/v24i1p21
+- [ ] https://cameroncounts.wordpress.com/2012/04/12/counting-colourings-of-graphs/
+- [ ] https://cameroncounts.wordpress.com/2015/02/11/orbital-combinatorics/
+- [ ] http://www.combinatorics.org/ojs/index.php/eljc/article/view/v16i2r12/pdf
+- [ ] https://cameroncounts.wordpress.com/2017/02/03/algebraic-properties-of-chromatic-polynomials-2/
+
+## 21
+
+- [ ] http://www.combinatorics.org/files/Surveys/ds5/VennSymmExamples.html
+- [ ] http://www.combinatorics.org/ojs/index.php/eljc/article/view/v20i3p13
