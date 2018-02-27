@@ -78,3 +78,7 @@
 
 - [ ] http://www.combinatorics.org/files/Surveys/ds5/VennSymmExamples.html
 - [ ] http://www.combinatorics.org/ojs/index.php/eljc/article/view/v20i3p13
+
+## 27
+
+- [ ] https://rjlipton.wordpress.com/2017/08/09/modeling-reality/
