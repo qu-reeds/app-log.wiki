@@ -82,3 +82,4 @@
 ## 27
 
 - [ ] https://rjlipton.wordpress.com/2017/08/09/modeling-reality/
+  - [`tw`](https://twitter.com/sigfpe/status/968271197803704320)
